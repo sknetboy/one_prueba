@@ -1,0 +1,11 @@
+datetime,value,unit,latitude,longitude,zipcode,parameter,source
+2024-01-01,30,ug/m3,39.95,-75.16,19104,pm25,synthetic
+2024-01-02,33,ug/m3,39.95,-75.16,19104,pm25,synthetic
+2024-01-01,14,ppb,39.95,-75.16,19104,o3,synthetic
+2024-01-02,17,ppb,39.95,-75.16,19104,o3,synthetic
+2024-01-01,23,C,39.95,-75.16,19104,temperature,synthetic
+2024-01-02,24,C,39.95,-75.16,19104,temperature,synthetic
+2024-01-01,26,ug/m3,39.96,-75.17,19103,pm25,synthetic
+2024-01-02,28,ug/m3,39.96,-75.17,19103,pm25,synthetic
+2024-01-01,11,ppb,39.96,-75.17,19103,o3,synthetic
+2024-01-02,13,ppb,39.96,-75.17,19103,o3,synthetic
